@@ -6,7 +6,7 @@ public static class HeistArcadeSupplies
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     static void Listen(){SceneManager.sceneLoaded-=Restore;SceneManager.sceneLoaded+=Restore;}
     static void Restore(Scene scene, LoadSceneMode mode){
-        if(scene.name!="Level3")return;
+        if(scene.name!="Level3" && scene.name!="Level4")return;
         var root=GameObject.Find("Encore reward stations");if(!root)return;
         string[] keys={"Soda","Protein","Cell"};
         foreach(Transform t in root.transform){

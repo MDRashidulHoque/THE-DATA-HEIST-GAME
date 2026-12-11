@@ -10,7 +10,7 @@ public class EncoreBalance : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     static void Listen(){SceneManager.sceneLoaded-=Enter;SceneManager.sceneLoaded+=Enter;}
     static void Enter(Scene scene,LoadSceneMode mode){
-        if(scene.name!="Game" && scene.name!="Level2" && scene.name!="Level3" && scene.name!="MainMenu")return;
+        if(scene.name!="Game" && scene.name!="Level2" && scene.name!="Level3" && scene.name!="Level4" && scene.name!="MainMenu")return;
         if(!EncoreEconomy.Active || string.IsNullOrWhiteSpace(EncoreEconomy.Active.walletKey))return;
         var go=new GameObject("Encore Credits",typeof(RectTransform));SceneManager.MoveGameObjectToScene(go,scene);go.AddComponent<EncoreBalance>();
     }

@@ -8,7 +8,7 @@ public class EncoreRunner : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     static void Listen(){SceneManager.sceneLoaded-=Enter;SceneManager.sceneLoaded+=Enter;}
     static void Enter(Scene scene,LoadSceneMode mode){
-        if(scene.name!="Game" && scene.name!="Level2" && scene.name!="Level3")return;
+        if(scene.name!="Game" && scene.name!="Level2" && scene.name!="Level3" && scene.name!="Level4")return;
         if(PlayerPrefs.GetInt(EncoreChoice.Key)!=1)return;
         var hp=Object.FindFirstObjectByType<HeistHealth>();
         if(hp && !hp.GetComponent<EncoreRunner>())hp.gameObject.AddComponent<EncoreRunner>();

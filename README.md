@@ -8,7 +8,7 @@ The Data Heist Game is a single-player 2D action runner built in Unity. Race acr
 
 ## Features
 
-- Three campaign levels with rooftop platforming and a lakeside highway finale.
+- Four campaign levels with rooftop platforming, a lakeside highway, and a lockdown extraction finale.
 - Automatic forward movement, jumping, double jumping, crouching, and ranged attacks.
 - Enemy encounters and hazards including drones, turrets, and timed lasers.
 - Health pickups, collectible cash, and a character shop with purchasable unlocks in the standalone build. The Unity Editor allows direct selection of shop characters for testing.
@@ -34,9 +34,9 @@ The Data Heist Game is a single-player 2D action runner built in Unity. Race acr
    ```
 
 3. Open the project with the specified editor version and wait for Unity to finish importing assets and resolving packages.
-4. Open [MainMenu.unity](Assets/Scenes/MainMenu.unity), enter Play Mode, and select **Play**.
+4. Open [MainMenu.unity](Assets/Scenes/MainMenu.unity), enter Play Mode, and select **Play** to choose a level.
 
-To make a standalone build, open **File > Build Profiles** and select a target with its Unity build module installed. Confirm the enabled scenes appear in this order: `MainMenu`, `Game`, `Level2`, `Level3`. Select **Build** and choose an output folder outside the tracked project files.
+To make a standalone build, open **File > Build Profiles** and select a target with its Unity build module installed. Confirm the enabled scenes appear in this order: `MainMenu`, `Game`, `Level2`, `Level3`, `Level4`. Select **Build** and choose an output folder outside the tracked project files.
 
 ## Technology and project structure
 
