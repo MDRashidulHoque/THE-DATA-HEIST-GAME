@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: ef091f84ad0fe7e40a6ec36d3ce40cee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4062763295697133512
+    second: Magenta neon energy bolt-2_0
+  - first:
+      213: -1446268396841474266
+    second: Magenta neon energy bolt-2_1
+  - first:
+      213: -549585201982931108
+    second: Magenta neon energy bolt-2_2
+  - first:
+      213: 5154197542772810197
+    second: Magenta neon energy bolt-2_3
+  - first:
+      213: 3999865514060510348
+    second: Magenta neon energy bolt-2_4
+  - first:
+      213: -1438804070580930120
+    second: Magenta neon energy bolt-2_5
+  - first:
+      213: -6786976248042947376
+    second: Magenta neon energy bolt-2_6
+  - first:
+      213: 8388900091354318204
+    second: Magenta neon energy bolt-2_7
+  - first:
+      213: 2685652670992427074
+    second: Magenta neon energy bolt-2_8
+  - first:
+      213: -7549125152124932127
+    second: Magenta neon energy bolt-2_9
+  - first:
+      213: 5956520184521346915
+    second: Magenta neon energy bolt-2_10
+  - first:
+      213: -7985414911931947355
+    second: Magenta neon energy bolt-2_11
+  - first:
+      213: -6519451765885274743
+    second: Magenta neon energy bolt-2_12
+  - first:
+      213: -4692129429163547975
+    second: Magenta neon energy bolt-2_13
+  - first:
+      213: 6501938474728955051
+    second: Magenta neon energy bolt-2_14
+  - first:
+      213: -7514086776437604542
+    second: Magenta neon energy bolt-2_15
+  - first:
+      213: -3860222734810825780
+    second: Magenta neon energy bolt-2_16
+  - first:
+      213: -4078386466251641252
+    second: Magenta neon energy bolt-2_17
+  - first:
+      213: -7212216673270338591
+    second: Magenta neon energy bolt-2_18
+  - first:
+      213: 7059394376337004069
+    second: Magenta neon energy bolt-2_19
+  - first:
+      213: -895646252216436925
+    second: Magenta neon energy bolt-2_20
+  - first:
+      213: 7778871379877290124
+    second: Magenta neon energy bolt-2_21
+  - first:
+      213: -6510355174649612261
+    second: Magenta neon energy bolt-2_22
+  - first:
+      213: 867281707748292426
+    second: Magenta neon energy bolt-2_23
+  - first:
+      213: -6314792413700038666
+    second: Magenta neon energy bolt-2_24
+  - first:
+      213: -7804138097323275982
+    second: Magenta neon energy bolt-2_25
+  - first:
+      213: 1285676867682032145
+    second: Magenta neon energy bolt-2_26
+  - first:
+      213: -8662381129480661556
+    second: Magenta neon energy bolt-2_27
+  - first:
+      213: -4960413574956381043
+    second: Magenta neon energy bolt-2_28
+  - first:
+      213: 3162048727378984111
+    second: Magenta neon energy bolt-2_29
+  - first:
+      213: -2463776245677402278
+    second: Magenta neon energy bolt-2_30
+  - first:
+      213: -1341804573411863207
+    second: Magenta neon energy bolt-2_31
+  - first:
+      213: -1646324252706910652
+    second: Magenta neon energy bolt-2_32
+  - first:
+      213: -1888232708747309942
+    second: Magenta neon energy bolt-2_33
+  - first:
+      213: -9013875324063763672
+    second: Magenta neon energy bolt-2_34
+  - first:
+      213: 2898822090760120028
+    second: Magenta neon energy bolt-2_35
+  - first:
+      213: -3462217020918232209
+    second: Magenta neon energy bolt-2_36
+  - first:
+      213: -4095274796359455561
+    second: Magenta neon energy bolt-2_37
+  - first:
+      213: -8782808956608559522
+    second: Magenta neon energy bolt-2_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_0
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 25
+        width: 1722
+        height: 598
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8302a79de4a2e97c0800000000000000
+      internalID: -4062763295697133512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_1
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 602
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627e3644e82ddebe0800000000000000
+      internalID: -1446268396841474266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_2
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 600
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ffefdab2b7f58f0800000000000000
+      internalID: -549585201982931108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_3
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 608
+        width: 47
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d12a276b53678740800000000000000
+      internalID: 5154197542772810197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_4
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 610
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8479ea2e70628730800000000000000
+      internalID: 3999865514060510348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_5
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 580
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b933a72257580ce0800000000000000
+      internalID: -1438804070580930120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_6
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 578
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcf264bf01dfc1a0800000000000000
+      internalID: -6786976248042947376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_7
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 575
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c758a61df2c5b6470800000000000000
+      internalID: 8388900091354318204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_8
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 578
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248259400ea554520800000000000000
+      internalID: 2685652670992427074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_9
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 568
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef60aecbae1c3790800000000000000
+      internalID: -7549125152124932127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_10
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 561
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fc6df7c8fc9a250800000000000000
+      internalID: 5956520184521346915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_11
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 562
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a66036327b1e2190800000000000000
+      internalID: -7985414911931947355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_12
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 562
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9857d1419214685a0800000000000000
+      internalID: -6519451765885274743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_13
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 546
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2ec86e42532eeb0800000000000000
+      internalID: -4692129429163547975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_14
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 546
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac1aa118968b3a50800000000000000
+      internalID: 6501938474728955051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_15
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 546
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ff9fe53e998b790800000000000000
+      internalID: -7514086776437604542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_16
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 547
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbb6b100ebbd6ac0800000000000000
+      internalID: -3860222734810825780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_17
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 554
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e6f4efd19a667c0800000000000000
+      internalID: -4078386466251641252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_18
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 537
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb629ac52f09eb90800000000000000
+      internalID: -7212216673270338591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_19
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 530
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52615f278c108f160800000000000000
+      internalID: 7059394376337004069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_20
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 508
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347ba3c9a760293f0800000000000000
+      internalID: -895646252216436925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_21
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 425
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80e9074e4a14fb60800000000000000
+      internalID: 7778871379877290124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_22
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 337
+        width: 75
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b183265467296a5a0800000000000000
+      internalID: -6510355174649612261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_23
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 276
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47f78e3e14390c00800000000000000
+      internalID: 867281707748292426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_24
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 256
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffd317c1c95d58a0800000000000000
+      internalID: -6314792413700038666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_25
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 256
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23904f2afb122b390800000000000000
+      internalID: -7804138097323275982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_26
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 160
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11adf12ac44a7d110800000000000000
+      internalID: 1285676867682032145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_27
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 168
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5124c024a09c780800000000000000
+      internalID: -8662381129480661556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_28
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c03bd8222192bb0800000000000000
+      internalID: -4960413574956381043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_29
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 144
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac76e5709ad1eb20800000000000000
+      internalID: 3162048727378984111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_30
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 146
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a575a56ee88eecdd0800000000000000
+      internalID: -2463776245677402278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_31
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9559ac389d3f06de0800000000000000
+      internalID: -1341804573411863207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_32
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 127
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e4b4490d41729e0800000000000000
+      internalID: -1646324252706910652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_33
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 130
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cc7dd0b56abc5e0800000000000000
+      internalID: -1888232708747309942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_34
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 130
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823358b762848e280800000000000000
+      internalID: -9013875324063763672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_35
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 133
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6efca355faa3820800000000000000
+      internalID: 2898822090760120028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_36
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 114
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b8bdc86fbb3ffc0800000000000000
+      internalID: -3462217020918232209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_37
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 112
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc62693549aa27c0800000000000000
+      internalID: -4095274796359455561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magenta neon energy bolt-2_38
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 105
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e564a3b89c13d1680800000000000000
+      internalID: -8782808956608559522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magenta neon energy bolt-2_0: -4062763295697133512
+      Magenta neon energy bolt-2_1: -1446268396841474266
+      Magenta neon energy bolt-2_10: 5956520184521346915
+      Magenta neon energy bolt-2_11: -7985414911931947355
+      Magenta neon energy bolt-2_12: -6519451765885274743
+      Magenta neon energy bolt-2_13: -4692129429163547975
+      Magenta neon energy bolt-2_14: 6501938474728955051
+      Magenta neon energy bolt-2_15: -7514086776437604542
+      Magenta neon energy bolt-2_16: -3860222734810825780
+      Magenta neon energy bolt-2_17: -4078386466251641252
+      Magenta neon energy bolt-2_18: -7212216673270338591
+      Magenta neon energy bolt-2_19: 7059394376337004069
+      Magenta neon energy bolt-2_2: -549585201982931108
+      Magenta neon energy bolt-2_20: -895646252216436925
+      Magenta neon energy bolt-2_21: 7778871379877290124
+      Magenta neon energy bolt-2_22: -6510355174649612261
+      Magenta neon energy bolt-2_23: 867281707748292426
+      Magenta neon energy bolt-2_24: -6314792413700038666
+      Magenta neon energy bolt-2_25: -7804138097323275982
+      Magenta neon energy bolt-2_26: 1285676867682032145
+      Magenta neon energy bolt-2_27: -8662381129480661556
+      Magenta neon energy bolt-2_28: -4960413574956381043
+      Magenta neon energy bolt-2_29: 3162048727378984111
+      Magenta neon energy bolt-2_3: 5154197542772810197
+      Magenta neon energy bolt-2_30: -2463776245677402278
+      Magenta neon energy bolt-2_31: -1341804573411863207
+      Magenta neon energy bolt-2_32: -1646324252706910652
+      Magenta neon energy bolt-2_33: -1888232708747309942
+      Magenta neon energy bolt-2_34: -9013875324063763672
+      Magenta neon energy bolt-2_35: 2898822090760120028
+      Magenta neon energy bolt-2_36: -3462217020918232209
+      Magenta neon energy bolt-2_37: -4095274796359455561
+      Magenta neon energy bolt-2_38: -8782808956608559522
+      Magenta neon energy bolt-2_4: 3999865514060510348
+      Magenta neon energy bolt-2_5: -1438804070580930120
+      Magenta neon energy bolt-2_6: -6786976248042947376
+      Magenta neon energy bolt-2_7: 8388900091354318204
+      Magenta neon energy bolt-2_8: 2685652670992427074
+      Magenta neon energy bolt-2_9: -7549125152124932127
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: fb246f1e0e005454caeddf90960fb04f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7548489831314707230
+    second: Wet Neon Rooftop Platform_0
+  - first:
+      213: 2324280768591584156
+    second: Wet Neon Rooftop Platform_1
+  - first:
+      213: 2931179548528737700
+    second: Wet Neon Rooftop Platform_2
+  - first:
+      213: 2176820861033873466
+    second: Wet Neon Rooftop Platform_3
+  - first:
+      213: -748108473395880592
+    second: Wet Neon Rooftop Platform_4
+  - first:
+      213: 251926514531517167
+    second: Wet Neon Rooftop Platform_5
+  - first:
+      213: 8085979693843984245
+    second: Wet Neon Rooftop Platform_6
+  - first:
+      213: -3586396646363397040
+    second: Wet Neon Rooftop Platform_7
+  - first:
+      213: 613612652796918317
+    second: Wet Neon Rooftop Platform_8
+  - first:
+      213: 2724644805732257521
+    second: Wet Neon Rooftop Platform_9
+  - first:
+      213: 3697567749756381590
+    second: Wet Neon Rooftop Platform_10
+  - first:
+      213: 9107937998767261104
+    second: Wet Neon Rooftop Platform_11
+  - first:
+      213: 4105586916170834093
+    second: Wet Neon Rooftop Platform_12
+  - first:
+      213: -2227274240764291811
+    second: Wet Neon Rooftop Platform_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 423
+        width: 311
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eca6d5fd706e3790800000000000000
+      internalID: -7548489831314707230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_1
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 651
+        width: 200
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b5c226b01814020800000000000000
+      internalID: 2324280768591584156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_2
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 378
+        width: 636
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adf1f2f444ada820800000000000000
+      internalID: 2931179548528737700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_3
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 441
+        width: 99
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3085913a0f953e10800000000000000
+      internalID: 2176820861033873466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_4
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 498
+        width: 170
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d57cd9e4f2e95f0800000000000000
+      internalID: -748108473395880592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_5
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 522
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2472884d50f7300800000000000000
+      internalID: 251926514531517167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_6
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 409
+        width: 57
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fa790b0bb273070800000000000000
+      internalID: 8085979693843984245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_7
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 482
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0548bdd604f8a3ec0800000000000000
+      internalID: -3586396646363397040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_8
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 482
+        width: 78
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a35a7e47df38800800000000000000
+      internalID: 613612652796918317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_9
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 389
+        width: 140
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fec8c8d302efc520800000000000000
+      internalID: 2724644805732257521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_10
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 486
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6996b212746605330800000000000000
+      internalID: 3697567749756381590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_11
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 433
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b50ecc9a55e56e70800000000000000
+      internalID: 9107937998767261104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_12
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 411
+        width: 142
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0aad44c89f9f830800000000000000
+      internalID: 4105586916170834093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wet Neon Rooftop Platform_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 2172
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15dddde0e12711e0800000000000000
+      internalID: -2227274240764291811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wet Neon Rooftop Platform_0: -7548489831314707230
+      Wet Neon Rooftop Platform_1: 2324280768591584156
+      Wet Neon Rooftop Platform_10: 3697567749756381590
+      Wet Neon Rooftop Platform_11: 9107937998767261104
+      Wet Neon Rooftop Platform_12: 4105586916170834093
+      Wet Neon Rooftop Platform_13: -2227274240764291811
+      Wet Neon Rooftop Platform_2: 2931179548528737700
+      Wet Neon Rooftop Platform_3: 2176820861033873466
+      Wet Neon Rooftop Platform_4: -748108473395880592
+      Wet Neon Rooftop Platform_5: 251926514531517167
+      Wet Neon Rooftop Platform_6: 8085979693843984245
+      Wet Neon Rooftop Platform_7: -3586396646363397040
+      Wet Neon Rooftop Platform_8: 613612652796918317
+      Wet Neon Rooftop Platform_9: 2724644805732257521
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

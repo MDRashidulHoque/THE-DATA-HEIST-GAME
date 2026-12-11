@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 3ca008de360a165449f743fe8f881a82
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3954982817517440168
+    second: Neon Swag Girl Jump Sprite-1_0
+  - first:
+      213: 2320380056510342766
+    second: Neon Swag Girl Jump Sprite-1_1
+  - first:
+      213: 3519391645899491034
+    second: Neon Swag Girl Jump Sprite-1_2
+  - first:
+      213: 1744141863018023652
+    second: Neon Swag Girl Jump Sprite-1_3
+  - first:
+      213: 8598830478801462558
+    second: Neon Swag Girl Jump Sprite-1_4
+  - first:
+      213: 6730207181143443950
+    second: Neon Swag Girl Jump Sprite-1_5
+  - first:
+      213: 3780586233749851069
+    second: Neon Swag Girl Jump Sprite-1_6
+  - first:
+      213: -7061939276741774147
+    second: Neon Swag Girl Jump Sprite-1_7
+  - first:
+      213: -6822888984228298688
+    second: Neon Swag Girl Jump Sprite-1_8
+  - first:
+      213: 7555867243766953755
+    second: Neon Swag Girl Jump Sprite-1_9
+  - first:
+      213: -7320524904772405168
+    second: Neon Swag Girl Jump Sprite-1_10
+  - first:
+      213: -9100491846229304321
+    second: Neon Swag Girl Jump Sprite-1_11
+  - first:
+      213: 48407788878016526
+    second: Neon Swag Girl Jump Sprite-1_12
+  - first:
+      213: 7923289140028790725
+    second: Neon Swag Girl Jump Sprite-1_13
+  - first:
+      213: 1002427770775890902
+    second: Neon Swag Girl Jump Sprite-1_14
+  - first:
+      213: 71028324912724784
+    second: Neon Swag Girl Jump Sprite-1_15
+  - first:
+      213: -4042105207242451922
+    second: Neon Swag Girl Jump Sprite-1_16
+  - first:
+      213: 7897822957469205462
+    second: Neon Swag Girl Jump Sprite-1_17
+  - first:
+      213: -8574572265859739054
+    second: Neon Swag Girl Jump Sprite-1_18
+  - first:
+      213: 6183306197208539410
+    second: Neon Swag Girl Jump Sprite-1_19
+  - first:
+      213: 2436934493648509127
+    second: Neon Swag Girl Jump Sprite-1_20
+  - first:
+      213: -7412458404319960446
+    second: Neon Swag Girl Jump Sprite-1_21
+  - first:
+      213: -2835997728156025850
+    second: Neon Swag Girl Jump Sprite-1_22
+  - first:
+      213: 1397889964732963936
+    second: Neon Swag Girl Jump Sprite-1_23
+  - first:
+      213: 251109480598439357
+    second: Neon Swag Girl Jump Sprite-1_24
+  - first:
+      213: -969410073274104037
+    second: Neon Swag Girl Jump Sprite-1_25
+  - first:
+      213: 4103386687673010352
+    second: Neon Swag Girl Jump Sprite-1_26
+  - first:
+      213: 4625166899898684823
+    second: Neon Swag Girl Jump Sprite-1_27
+  - first:
+      213: -4172442943298064851
+    second: Neon Swag Girl Jump Sprite-1_28
+  - first:
+      213: 3877302712697478093
+    second: Neon Swag Girl Jump Sprite-1_29
+  - first:
+      213: -8188348188349851809
+    second: Neon Swag Girl Jump Sprite-1_30
+  - first:
+      213: -7908563586375105012
+    second: Neon Swag Girl Jump Sprite-1_31
+  - first:
+      213: -3179086428530165188
+    second: Neon Swag Girl Jump Sprite-1_32
+  - first:
+      213: 1318631040463012131
+    second: Neon Swag Girl Jump Sprite-1_33
+  - first:
+      213: 8963974633472327428
+    second: Neon Swag Girl Jump Sprite-1_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1293
+        height: 1191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac86ea0bebe2e630800000000000000
+      internalID: 3954982817517440168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1068
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6623341e55a33020800000000000000
+      internalID: 2320380056510342766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1036
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6015f2e0467d030800000000000000
+      internalID: 3519391645899491034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_3
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1036
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eac31798cf643810800000000000000
+      internalID: 1744141863018023652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_4
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 999
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1563cc03ce255770800000000000000
+      internalID: 8598830478801462558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_5
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 997
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee986d8e5cf766d50800000000000000
+      internalID: 6730207181143443950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_6
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1004
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb44613627577430800000000000000
+      internalID: 3780586233749851069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_7
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 906
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db47d60c4a3fefd90800000000000000
+      internalID: -7061939276741774147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_8
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 846
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04085293e9a3051a0800000000000000
+      internalID: -6822888984228298688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 712
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b173dbab935dbd860800000000000000
+      internalID: 7555867243766953755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_10
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 681
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058f3a98265486a90800000000000000
+      internalID: -7320524904772405168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 633
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbd920e1ee84b180800000000000000
+      internalID: -9100491846229304321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_12
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 647
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00bf64a0aafba000800000000000000
+      internalID: 48407788878016526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_13
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 553
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c750245e7d25fd60800000000000000
+      internalID: 7923289140028790725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_14
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 471
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db65161fb659ed00800000000000000
+      internalID: 1002427770775890902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_15
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 436
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bf96b92e75cf000800000000000000
+      internalID: 71028324912724784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_16
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 236
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e249e81eabe87e7c0800000000000000
+      internalID: -4042105207242451922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_17
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 185
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d380e6a224ba9d60800000000000000
+      internalID: 7897822957469205462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_18
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 169
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252938844fff00980800000000000000
+      internalID: -8574572265859739054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_19
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 161
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211261ec9348fc550800000000000000
+      internalID: 6183306197208539410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_20
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 163
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8d0d2b20bb1d120800000000000000
+      internalID: 2436934493648509127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_21
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 145
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282662aaa58a12990800000000000000
+      internalID: -7412458404319960446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_22
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 135
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cf17d871384a8d0800000000000000
+      internalID: -2835997728156025850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_23
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 137
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cddfe348d466310800000000000000
+      internalID: 1397889964732963936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_24
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 145
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db58dcefdbe1c7300800000000000000
+      internalID: 251109480598439357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_25
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 126
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17cfccaca6fb82f0800000000000000
+      internalID: -969410073274104037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_26
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 122
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b801d6a37822f830800000000000000
+      internalID: 4103386687673010352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_27
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 114
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7951b5f4ac4ef2040800000000000000
+      internalID: 4625166899898684823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_28
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 104
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e2227ef318816c0800000000000000
+      internalID: -4172442943298064851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_29
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 96
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbddfc3642fec530800000000000000
+      internalID: 3877302712697478093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_30
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 80
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f579138d4b42d5e80800000000000000
+      internalID: -8188348188349851809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_31
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 82
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06c58ec1532f3290800000000000000
+      internalID: -7908563586375105012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_32
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 82
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ab13d9cbd91e3d0800000000000000
+      internalID: -3179086428530165188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_33
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 86
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3210a94e1f7bc4210800000000000000
+      internalID: 1318631040463012131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Swag Girl Jump Sprite-1_34
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 53
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ffabb9f6f666c70800000000000000
+      internalID: 8963974633472327428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon Swag Girl Jump Sprite-1_0: 3954982817517440168
+      Neon Swag Girl Jump Sprite-1_1: 2320380056510342766
+      Neon Swag Girl Jump Sprite-1_10: -7320524904772405168
+      Neon Swag Girl Jump Sprite-1_11: -9100491846229304321
+      Neon Swag Girl Jump Sprite-1_12: 48407788878016526
+      Neon Swag Girl Jump Sprite-1_13: 7923289140028790725
+      Neon Swag Girl Jump Sprite-1_14: 1002427770775890902
+      Neon Swag Girl Jump Sprite-1_15: 71028324912724784
+      Neon Swag Girl Jump Sprite-1_16: -4042105207242451922
+      Neon Swag Girl Jump Sprite-1_17: 7897822957469205462
+      Neon Swag Girl Jump Sprite-1_18: -8574572265859739054
+      Neon Swag Girl Jump Sprite-1_19: 6183306197208539410
+      Neon Swag Girl Jump Sprite-1_2: 3519391645899491034
+      Neon Swag Girl Jump Sprite-1_20: 2436934493648509127
+      Neon Swag Girl Jump Sprite-1_21: -7412458404319960446
+      Neon Swag Girl Jump Sprite-1_22: -2835997728156025850
+      Neon Swag Girl Jump Sprite-1_23: 1397889964732963936
+      Neon Swag Girl Jump Sprite-1_24: 251109480598439357
+      Neon Swag Girl Jump Sprite-1_25: -969410073274104037
+      Neon Swag Girl Jump Sprite-1_26: 4103386687673010352
+      Neon Swag Girl Jump Sprite-1_27: 4625166899898684823
+      Neon Swag Girl Jump Sprite-1_28: -4172442943298064851
+      Neon Swag Girl Jump Sprite-1_29: 3877302712697478093
+      Neon Swag Girl Jump Sprite-1_3: 1744141863018023652
+      Neon Swag Girl Jump Sprite-1_30: -8188348188349851809
+      Neon Swag Girl Jump Sprite-1_31: -7908563586375105012
+      Neon Swag Girl Jump Sprite-1_32: -3179086428530165188
+      Neon Swag Girl Jump Sprite-1_33: 1318631040463012131
+      Neon Swag Girl Jump Sprite-1_34: 8963974633472327428
+      Neon Swag Girl Jump Sprite-1_4: 8598830478801462558
+      Neon Swag Girl Jump Sprite-1_5: 6730207181143443950
+      Neon Swag Girl Jump Sprite-1_6: 3780586233749851069
+      Neon Swag Girl Jump Sprite-1_7: -7061939276741774147
+      Neon Swag Girl Jump Sprite-1_8: -6822888984228298688
+      Neon Swag Girl Jump Sprite-1_9: 7555867243766953755
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1989 @@
+fileFormatVersion: 2
+guid: b1c0626a254d09e488207b7c6ec4f238
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6671144350260980092
+    second: Neon cyberpunk floppy disk collectible_0
+  - first:
+      213: 3912080153200020089
+    second: Neon cyberpunk floppy disk collectible_1
+  - first:
+      213: -9027842154268399073
+    second: Neon cyberpunk floppy disk collectible_2
+  - first:
+      213: 6079970664528547936
+    second: Neon cyberpunk floppy disk collectible_3
+  - first:
+      213: -7994856550189467197
+    second: Neon cyberpunk floppy disk collectible_4
+  - first:
+      213: -15467995393347577
+    second: Neon cyberpunk floppy disk collectible_5
+  - first:
+      213: 2359956331788792709
+    second: Neon cyberpunk floppy disk collectible_6
+  - first:
+      213: -6993615186638358953
+    second: Neon cyberpunk floppy disk collectible_7
+  - first:
+      213: -6732241044305503433
+    second: Neon cyberpunk floppy disk collectible_8
+  - first:
+      213: -1806630545486040657
+    second: Neon cyberpunk floppy disk collectible_9
+  - first:
+      213: 7668185340276401151
+    second: Neon cyberpunk floppy disk collectible_10
+  - first:
+      213: -4166456466130542806
+    second: Neon cyberpunk floppy disk collectible_11
+  - first:
+      213: 341263769387713508
+    second: Neon cyberpunk floppy disk collectible_12
+  - first:
+      213: -1535555484016529082
+    second: Neon cyberpunk floppy disk collectible_13
+  - first:
+      213: -5137900266402728392
+    second: Neon cyberpunk floppy disk collectible_14
+  - first:
+      213: 4462269118611675098
+    second: Neon cyberpunk floppy disk collectible_15
+  - first:
+      213: -2460512640506725239
+    second: Neon cyberpunk floppy disk collectible_16
+  - first:
+      213: -5162664501332645483
+    second: Neon cyberpunk floppy disk collectible_17
+  - first:
+      213: -3576737909718639978
+    second: Neon cyberpunk floppy disk collectible_18
+  - first:
+      213: -5117673247901680728
+    second: Neon cyberpunk floppy disk collectible_19
+  - first:
+      213: -5463872184246654708
+    second: Neon cyberpunk floppy disk collectible_20
+  - first:
+      213: 1562359207163326191
+    second: Neon cyberpunk floppy disk collectible_21
+  - first:
+      213: 8222120115920773805
+    second: Neon cyberpunk floppy disk collectible_22
+  - first:
+      213: 794368900430757189
+    second: Neon cyberpunk floppy disk collectible_23
+  - first:
+      213: -5988547821143598787
+    second: Neon cyberpunk floppy disk collectible_24
+  - first:
+      213: 3569073773910488652
+    second: Neon cyberpunk floppy disk collectible_25
+  - first:
+      213: -4848130469161397854
+    second: Neon cyberpunk floppy disk collectible_26
+  - first:
+      213: -3323009836931396228
+    second: Neon cyberpunk floppy disk collectible_27
+  - first:
+      213: 7610177143643208375
+    second: Neon cyberpunk floppy disk collectible_28
+  - first:
+      213: -1646528939530799692
+    second: Neon cyberpunk floppy disk collectible_29
+  - first:
+      213: 4872825900242944706
+    second: Neon cyberpunk floppy disk collectible_30
+  - first:
+      213: 8230915455908445641
+    second: Neon cyberpunk floppy disk collectible_31
+  - first:
+      213: 8352834689982148342
+    second: Neon cyberpunk floppy disk collectible_32
+  - first:
+      213: -4202135645871830250
+    second: Neon cyberpunk floppy disk collectible_33
+  - first:
+      213: 4937967229684931660
+    second: Neon cyberpunk floppy disk collectible_34
+  - first:
+      213: 8278116411460000803
+    second: Neon cyberpunk floppy disk collectible_35
+  - first:
+      213: -1721168724233118378
+    second: Neon cyberpunk floppy disk collectible_36
+  - first:
+      213: -4820338586091348353
+    second: Neon cyberpunk floppy disk collectible_37
+  - first:
+      213: -4600564430742083637
+    second: Neon cyberpunk floppy disk collectible_38
+  - first:
+      213: 5899853811768205035
+    second: Neon cyberpunk floppy disk collectible_39
+  - first:
+      213: -2144034576000926040
+    second: Neon cyberpunk floppy disk collectible_40
+  - first:
+      213: -2118964892616805307
+    second: Neon cyberpunk floppy disk collectible_41
+  - first:
+      213: 1754948717866925654
+    second: Neon cyberpunk floppy disk collectible_42
+  - first:
+      213: -490169280945490624
+    second: Neon cyberpunk floppy disk collectible_43
+  - first:
+      213: -2392632057946926215
+    second: Neon cyberpunk floppy disk collectible_44
+  - first:
+      213: 8288161567648315992
+    second: Neon cyberpunk floppy disk collectible_45
+  - first:
+      213: 7587262057496888215
+    second: Neon cyberpunk floppy disk collectible_46
+  - first:
+      213: 7818677054832929044
+    second: Neon cyberpunk floppy disk collectible_47
+  - first:
+      213: 3501213718021057158
+    second: Neon cyberpunk floppy disk collectible_48
+  - first:
+      213: 8495347084805521735
+    second: Neon cyberpunk floppy disk collectible_49
+  - first:
+      213: 2447588420736151973
+    second: Neon cyberpunk floppy disk collectible_50
+  - first:
+      213: 8379684128746604227
+    second: Neon cyberpunk floppy disk collectible_51
+  - first:
+      213: -1918604204571206677
+    second: Neon cyberpunk floppy disk collectible_52
+  - first:
+      213: 4037784785808383864
+    second: Neon cyberpunk floppy disk collectible_53
+  - first:
+      213: 327758168964085309
+    second: Neon cyberpunk floppy disk collectible_54
+  - first:
+      213: 2626449866352377276
+    second: Neon cyberpunk floppy disk collectible_55
+  - first:
+      213: -385678463867351680
+    second: Neon cyberpunk floppy disk collectible_56
+  - first:
+      213: -404959088016642216
+    second: Neon cyberpunk floppy disk collectible_57
+  - first:
+      213: -4097962052480896641
+    second: Neon cyberpunk floppy disk collectible_58
+  - first:
+      213: 7768887102787354892
+    second: Neon cyberpunk floppy disk collectible_59
+  - first:
+      213: 6250306623679082817
+    second: Neon cyberpunk floppy disk collectible_60
+  - first:
+      213: -3752068336886026706
+    second: Neon cyberpunk floppy disk collectible_61
+  - first:
+      213: 3042703247286738333
+    second: Neon cyberpunk floppy disk collectible_62
+  - first:
+      213: 8283719947271626899
+    second: Neon cyberpunk floppy disk collectible_63
+  - first:
+      213: 3514216710967660876
+    second: Neon cyberpunk floppy disk collectible_64
+  - first:
+      213: -993188742272039980
+    second: Neon cyberpunk floppy disk collectible_65
+  - first:
+      213: -9102907195203023741
+    second: Neon cyberpunk floppy disk collectible_66
+  - first:
+      213: 4653944280463099836
+    second: Neon cyberpunk floppy disk collectible_67
+  - first:
+      213: 2151714417060726605
+    second: Neon cyberpunk floppy disk collectible_68
+  - first:
+      213: -8490368623071863265
+    second: Neon cyberpunk floppy disk collectible_69
+  - first:
+      213: -7883485770553915208
+    second: Neon cyberpunk floppy disk collectible_70
+  - first:
+      213: -7288358362895259996
+    second: Neon cyberpunk floppy disk collectible_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1500
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 954
+        width: 162
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48617550f855b63a0800000000000000
+      internalID: -6671144350260980092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 1149
+        height: 1201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ac7581c208a4630800000000000000
+      internalID: 3912080153200020089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_2
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 1128
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ae88a6469a6b280800000000000000
+      internalID: -9027842154268399073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_3
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 967
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06015083b15606450800000000000000
+      internalID: 6079970664528547936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_4
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 956
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c970cf73509c0190800000000000000
+      internalID: -7994856550189467197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_5
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 901
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700313da0fb09cff0800000000000000
+      internalID: -15467995393347577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_6
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 946
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58374b9b7cf30c020800000000000000
+      internalID: 2359956331788792709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_7
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 920
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756b4a0aa00b1fe90800000000000000
+      internalID: -6993615186638358953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_8
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 921
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b9ddb60764292a0800000000000000
+      internalID: -6732241044305503433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_9
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 899
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa13fef371f8de6e0800000000000000
+      internalID: -1806630545486040657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_10
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 872
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3680f60fdda6a60800000000000000
+      internalID: 7668185340276401151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_11
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 842
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fd82c3be5cd26c0800000000000000
+      internalID: -4166456466130542806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 726
+        width: 92
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3c01517996cb400800000000000000
+      internalID: 341263769387713508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_13
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 830
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641ba4a4c6c90bae0800000000000000
+      internalID: -1535555484016529082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_14
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 834
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8363ea1fde282b8b0800000000000000
+      internalID: -5137900266402728392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_15
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 834
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad75b0b0f1a2ded30800000000000000
+      internalID: 4462269118611675098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_16
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 707
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cfc313ac08addd0800000000000000
+      internalID: -2460512640506725239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_17
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 752
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5996c8f2df78a58b0800000000000000
+      internalID: -5162664501332645483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_18
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 750
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a1c8c42dfdc5ec0800000000000000
+      internalID: -3576737909718639978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_19
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 731
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abfc4eab4f5af8b0800000000000000
+      internalID: -5117673247901680728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_20
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 707
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0927df723d6c24b0800000000000000
+      internalID: -5463872184246654708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_21
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 643
+        width: 46
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feee782db6d9ea510800000000000000
+      internalID: 1562359207163326191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_22
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 622
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da22d0acea6da1270800000000000000
+      internalID: 8222120115920773805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_23
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 520
+        width: 88
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54dfac26e4a260b00800000000000000
+      internalID: 794368900430757189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_24
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 609
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39db404c7764eca0800000000000000
+      internalID: -5988547821143598787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_25
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 538
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46f81700b5e78130800000000000000
+      internalID: 3569073773910488652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_26
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 519
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a113e8560bf7bcb0800000000000000
+      internalID: -4848130469161397854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_27
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 497
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d439cc82c42e1d0800000000000000
+      internalID: -3323009836931396228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_28
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 514
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba76acaac7cc9960800000000000000
+      internalID: 7610177143643208375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_29
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 433
+        width: 74
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5bdd637aa5629e0800000000000000
+      internalID: -1646528939530799692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_30
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 474
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2cd44c651cf9340800000000000000
+      internalID: 4872825900242944706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_31
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 488
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdf1b57ff51a3270800000000000000
+      internalID: 8230915455908445641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_32
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 458
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe22f335ea3be370800000000000000
+      internalID: 8352834689982148342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_33
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 409
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b8dc9d4e30fa5c0800000000000000
+      internalID: -4202135645871830250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_34
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 341
+        width: 90
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cd3ed680f278440800000000000000
+      internalID: 4937967229684931660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_35
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 369
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c97625407c1e270800000000000000
+      internalID: 8278116411460000803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_36
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 333
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d92991a2e2d18e0800000000000000
+      internalID: -1721168724233118378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_37
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 258
+        width: 38
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e9aee5897ba1db0800000000000000
+      internalID: -4820338586091348353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 341
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7225b66038720c0800000000000000
+      internalID: -4600564430742083637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_39
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 339
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee9d2578cd70e150800000000000000
+      internalID: 5899853811768205035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_40
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 325
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae3f47a9ebde32e0800000000000000
+      internalID: -2144034576000926040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_41
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 329
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5443d0c28ace792e0800000000000000
+      internalID: -2118964892616805307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_42
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 268
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e3c7f8f84da5810800000000000000
+      internalID: 1754948717866925654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_43
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 299
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0457f61d2a19239f0800000000000000
+      internalID: -490169280945490624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_44
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 305
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9739cdbe1d9abced0800000000000000
+      internalID: -2392632057946926215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_45
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 239
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85af8b08807750370800000000000000
+      internalID: 8288161567648315992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_46
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 256
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793c6ea64ae5b4960800000000000000
+      internalID: 7587262057496888215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_47
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 258
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41960d23b55818c60800000000000000
+      internalID: 7818677054832929044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_48
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 197
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68aae59835fc69030800000000000000
+      internalID: 3501213718021057158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_49
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 176
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741cb71d92985e570800000000000000
+      internalID: 8495347084805521735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_50
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 130
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1765663b497f120800000000000000
+      internalID: 2447588420736151973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_51
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 136
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c68bef415e9a4470800000000000000
+      internalID: 8379684128746604227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_52
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 81
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb56f124afbf55e0800000000000000
+      internalID: -1918604204571206677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_53
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 65
+        width: 61
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fd59d9ed7190830800000000000000
+      internalID: 4037784785808383864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_54
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 95
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d363651715e6c8400800000000000000
+      internalID: 327758168964085309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_55
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 77
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd3e48ec36037420800000000000000
+      internalID: 2626449866352377276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_56
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 97
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d0ba30b7bc5aaf0800000000000000
+      internalID: -385678463867351680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_57
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 88
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fa332eadb416af0800000000000000
+      internalID: -404959088016642216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_58
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 75
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7178d6a93d1127c0800000000000000
+      internalID: -4097962052480896641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_59
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 77
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0101cd98a1a0db60800000000000000
+      internalID: 7768887102787354892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_60
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 65
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141b9a932cc8db650800000000000000
+      internalID: 6250306623679082817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_61
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 67
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2eeae61ab9fdebc0800000000000000
+      internalID: -3752068336886026706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_62
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 65
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d14738b7ad93a20800000000000000
+      internalID: 3042703247286738333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_63
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 39
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39061fb276fa5f270800000000000000
+      internalID: 8283719947271626899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_64
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 31
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4118f0ca7105c030800000000000000
+      internalID: 3514216710967660876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_65
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 36
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d345fdd91c7732f0800000000000000
+      internalID: -993188742272039980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_66
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 49
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c839e922afba180800000000000000
+      internalID: -9102907195203023741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_67
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 34
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7c6795aa1269040800000000000000
+      internalID: 4653944280463099836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_68
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47cdfeacdc6cdd10800000000000000
+      internalID: 2151714417060726605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_69
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1edda1a8b62c2a80800000000000000
+      internalID: -8490368623071863265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_70
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 23
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8894ec57b389290800000000000000
+      internalID: -7883485770553915208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon cyberpunk floppy disk collectible_71
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 21
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a661ef2fac8ada90800000000000000
+      internalID: -7288358362895259996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon cyberpunk floppy disk collectible_0: -6671144350260980092
+      Neon cyberpunk floppy disk collectible_1: 3912080153200020089
+      Neon cyberpunk floppy disk collectible_10: 7668185340276401151
+      Neon cyberpunk floppy disk collectible_11: -4166456466130542806
+      Neon cyberpunk floppy disk collectible_12: 341263769387713508
+      Neon cyberpunk floppy disk collectible_13: -1535555484016529082
+      Neon cyberpunk floppy disk collectible_14: -5137900266402728392
+      Neon cyberpunk floppy disk collectible_15: 4462269118611675098
+      Neon cyberpunk floppy disk collectible_16: -2460512640506725239
+      Neon cyberpunk floppy disk collectible_17: -5162664501332645483
+      Neon cyberpunk floppy disk collectible_18: -3576737909718639978
+      Neon cyberpunk floppy disk collectible_19: -5117673247901680728
+      Neon cyberpunk floppy disk collectible_2: -9027842154268399073
+      Neon cyberpunk floppy disk collectible_20: -5463872184246654708
+      Neon cyberpunk floppy disk collectible_21: 1562359207163326191
+      Neon cyberpunk floppy disk collectible_22: 8222120115920773805
+      Neon cyberpunk floppy disk collectible_23: 794368900430757189
+      Neon cyberpunk floppy disk collectible_24: -5988547821143598787
+      Neon cyberpunk floppy disk collectible_25: 3569073773910488652
+      Neon cyberpunk floppy disk collectible_26: -4848130469161397854
+      Neon cyberpunk floppy disk collectible_27: -3323009836931396228
+      Neon cyberpunk floppy disk collectible_28: 7610177143643208375
+      Neon cyberpunk floppy disk collectible_29: -1646528939530799692
+      Neon cyberpunk floppy disk collectible_3: 6079970664528547936
+      Neon cyberpunk floppy disk collectible_30: 4872825900242944706
+      Neon cyberpunk floppy disk collectible_31: 8230915455908445641
+      Neon cyberpunk floppy disk collectible_32: 8352834689982148342
+      Neon cyberpunk floppy disk collectible_33: -4202135645871830250
+      Neon cyberpunk floppy disk collectible_34: 4937967229684931660
+      Neon cyberpunk floppy disk collectible_35: 8278116411460000803
+      Neon cyberpunk floppy disk collectible_36: -1721168724233118378
+      Neon cyberpunk floppy disk collectible_37: -4820338586091348353
+      Neon cyberpunk floppy disk collectible_38: -4600564430742083637
+      Neon cyberpunk floppy disk collectible_39: 5899853811768205035
+      Neon cyberpunk floppy disk collectible_4: -7994856550189467197
+      Neon cyberpunk floppy disk collectible_40: -2144034576000926040
+      Neon cyberpunk floppy disk collectible_41: -2118964892616805307
+      Neon cyberpunk floppy disk collectible_42: 1754948717866925654
+      Neon cyberpunk floppy disk collectible_43: -490169280945490624
+      Neon cyberpunk floppy disk collectible_44: -2392632057946926215
+      Neon cyberpunk floppy disk collectible_45: 8288161567648315992
+      Neon cyberpunk floppy disk collectible_46: 7587262057496888215
+      Neon cyberpunk floppy disk collectible_47: 7818677054832929044
+      Neon cyberpunk floppy disk collectible_48: 3501213718021057158
+      Neon cyberpunk floppy disk collectible_49: 8495347084805521735
+      Neon cyberpunk floppy disk collectible_5: -15467995393347577
+      Neon cyberpunk floppy disk collectible_50: 2447588420736151973
+      Neon cyberpunk floppy disk collectible_51: 8379684128746604227
+      Neon cyberpunk floppy disk collectible_52: -1918604204571206677
+      Neon cyberpunk floppy disk collectible_53: 4037784785808383864
+      Neon cyberpunk floppy disk collectible_54: 327758168964085309
+      Neon cyberpunk floppy disk collectible_55: 2626449866352377276
+      Neon cyberpunk floppy disk collectible_56: -385678463867351680
+      Neon cyberpunk floppy disk collectible_57: -404959088016642216
+      Neon cyberpunk floppy disk collectible_58: -4097962052480896641
+      Neon cyberpunk floppy disk collectible_59: 7768887102787354892
+      Neon cyberpunk floppy disk collectible_6: 2359956331788792709
+      Neon cyberpunk floppy disk collectible_60: 6250306623679082817
+      Neon cyberpunk floppy disk collectible_61: -3752068336886026706
+      Neon cyberpunk floppy disk collectible_62: 3042703247286738333
+      Neon cyberpunk floppy disk collectible_63: 8283719947271626899
+      Neon cyberpunk floppy disk collectible_64: 3514216710967660876
+      Neon cyberpunk floppy disk collectible_65: -993188742272039980
+      Neon cyberpunk floppy disk collectible_66: -9102907195203023741
+      Neon cyberpunk floppy disk collectible_67: 4653944280463099836
+      Neon cyberpunk floppy disk collectible_68: 2151714417060726605
+      Neon cyberpunk floppy disk collectible_69: -8490368623071863265
+      Neon cyberpunk floppy disk collectible_7: -6993615186638358953
+      Neon cyberpunk floppy disk collectible_70: -7883485770553915208
+      Neon cyberpunk floppy disk collectible_71: -7288358362895259996
+      Neon cyberpunk floppy disk collectible_8: -6732241044305503433
+      Neon cyberpunk floppy disk collectible_9: -1806630545486040657
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

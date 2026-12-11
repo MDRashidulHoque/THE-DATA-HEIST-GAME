@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 35faebe2df99df047a3bd7862d9e6f54
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8923405158228938853
+    second: Neon-lined cyberpunk platform segment_0
+  - first:
+      213: -8781734926562365212
+    second: Neon-lined cyberpunk platform segment_1
+  - first:
+      213: 7920196605747441817
+    second: Neon-lined cyberpunk platform segment_2
+  - first:
+      213: 7902552389046434187
+    second: Neon-lined cyberpunk platform segment_3
+  - first:
+      213: -7101748146740837434
+    second: Neon-lined cyberpunk platform segment_4
+  - first:
+      213: -6435824843441541765
+    second: Neon-lined cyberpunk platform segment_5
+  - first:
+      213: -5387126770357696208
+    second: Neon-lined cyberpunk platform segment_6
+  - first:
+      213: 6378183069244812775
+    second: Neon-lined cyberpunk platform segment_7
+  - first:
+      213: 8741943416014057592
+    second: Neon-lined cyberpunk platform segment_8
+  - first:
+      213: -5552801742828930624
+    second: Neon-lined cyberpunk platform segment_9
+  - first:
+      213: 2642067523885654643
+    second: Neon-lined cyberpunk platform segment_10
+  - first:
+      213: 1541978034912401369
+    second: Neon-lined cyberpunk platform segment_11
+  - first:
+      213: 4165069008723438600
+    second: Neon-lined cyberpunk platform segment_12
+  - first:
+      213: -5042277112386419577
+    second: Neon-lined cyberpunk platform segment_13
+  - first:
+      213: 8601129429758381776
+    second: Neon-lined cyberpunk platform segment_14
+  - first:
+      213: -1809750967336040818
+    second: Neon-lined cyberpunk platform segment_15
+  - first:
+      213: 8542662322056526369
+    second: Neon-lined cyberpunk platform segment_16
+  - first:
+      213: -3143915081472404372
+    second: Neon-lined cyberpunk platform segment_17
+  - first:
+      213: 1341091244098458765
+    second: Neon-lined cyberpunk platform segment_18
+  - first:
+      213: 5604039651696254890
+    second: Neon-lined cyberpunk platform segment_19
+  - first:
+      213: -3803375395269802067
+    second: Neon-lined cyberpunk platform segment_20
+  - first:
+      213: -1064427547242757799
+    second: Neon-lined cyberpunk platform segment_21
+  - first:
+      213: 675975298098827430
+    second: Neon-lined cyberpunk platform segment_22
+  - first:
+      213: -5598039417579371825
+    second: Neon-lined cyberpunk platform segment_23
+  - first:
+      213: -2624860015477122233
+    second: Neon-lined cyberpunk platform segment_24
+  - first:
+      213: -5146735356319856055
+    second: Neon-lined cyberpunk platform segment_25
+  - first:
+      213: -4254619929300202072
+    second: Neon-lined cyberpunk platform segment_26
+  - first:
+      213: -8860234942403863752
+    second: Neon-lined cyberpunk platform segment_27
+  - first:
+      213: 7087429009424419716
+    second: Neon-lined cyberpunk platform segment_28
+  - first:
+      213: 2360208995837072733
+    second: Neon-lined cyberpunk platform segment_29
+  - first:
+      213: 7082552191251070854
+    second: Neon-lined cyberpunk platform segment_30
+  - first:
+      213: 2707424289449519198
+    second: Neon-lined cyberpunk platform segment_31
+  - first:
+      213: -8593506592116801981
+    second: Neon-lined cyberpunk platform segment_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 15
+        width: 2152
+        height: 702
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f20ec6942b92480800000000000000
+      internalID: -8923405158228938853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_1
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 653
+        width: 128
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0fb96ac92012680800000000000000
+      internalID: -8781734926562365212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_2
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 646
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990b4d499d03aed60800000000000000
+      internalID: 7920196605747441817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_3
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 659
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89f60047818bad60800000000000000
+      internalID: 7902552389046434187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_4
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3493defa5817d90800000000000000
+      internalID: -7101748146740837434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_5
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 52
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d6802476b5fa6a0800000000000000
+      internalID: -6435824843441541765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_6
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 41
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03905dc9eb41d35b0800000000000000
+      internalID: -5387126770357696208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_7
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 65
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed6fba55bbd38850800000000000000
+      internalID: 6378183069244812775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_8
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 39
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8703516583f915970800000000000000
+      internalID: 8741943416014057592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_9
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9f2822c3c70f2b0800000000000000
+      internalID: -5552801742828930624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_10
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 47
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372ecc92a628aa420800000000000000
+      internalID: 2642067523885654643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_11
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7986e5ad4366510800000000000000
+      internalID: 1541978034912401369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_12
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 33
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ce2f9223c4dc930800000000000000
+      internalID: 4165069008723438600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_13
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 43
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78400217eab360ab0800000000000000
+      internalID: -5042277112386419577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_14
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 47
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de08e745a95d5770800000000000000
+      internalID: 8601129429758381776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_15
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 39
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86040c651972e6e0800000000000000
+      internalID: -1809750967336040818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_16
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 34
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12afa46fe12ad8670800000000000000
+      internalID: 8542662322056526369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_17
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6418dcf3e19e54d0800000000000000
+      internalID: -3143915081472404372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_18
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 45
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8410ef81638c9210800000000000000
+      internalID: 1341091244098458765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_19
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 27
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf1f8a2f5c85cd40800000000000000
+      internalID: 5604039651696254890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_20
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 39
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da78b79aa32b73bc0800000000000000
+      internalID: -3803375395269802067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_21
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 32
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951847d09c46a31f0800000000000000
+      internalID: -1064427547242757799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_22
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a09e10c3fb816900800000000000000
+      internalID: 675975298098827430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_23
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc20c843fc4cf42b0800000000000000
+      internalID: -5598039417579371825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_24
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 35
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b1c5819bf929bd0800000000000000
+      internalID: -2624860015477122233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_25
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a8c95467f1398b0800000000000000
+      internalID: -5146735356319856055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_26
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 33
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad83cb57bd84f4c0800000000000000
+      internalID: -4254619929300202072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_27
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 35
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b938f634f1a0580800000000000000
+      internalID: -8860234942403863752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_28
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b8a8d122b9b5260800000000000000
+      internalID: 7087429009424419716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_29
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 33
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55dc88a39521c020800000000000000
+      internalID: 2360208995837072733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_30
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 16
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f3fa661b74a4260800000000000000
+      internalID: 7082552191251070854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_31
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 17
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5827e4fb04b29520800000000000000
+      internalID: 2707424289449519198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon-lined cyberpunk platform segment_32
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 21
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e76e9e84bbdb880800000000000000
+      internalID: -8593506592116801981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon-lined cyberpunk platform segment_0: -8923405158228938853
+      Neon-lined cyberpunk platform segment_1: -8781734926562365212
+      Neon-lined cyberpunk platform segment_10: 2642067523885654643
+      Neon-lined cyberpunk platform segment_11: 1541978034912401369
+      Neon-lined cyberpunk platform segment_12: 4165069008723438600
+      Neon-lined cyberpunk platform segment_13: -5042277112386419577
+      Neon-lined cyberpunk platform segment_14: 8601129429758381776
+      Neon-lined cyberpunk platform segment_15: -1809750967336040818
+      Neon-lined cyberpunk platform segment_16: 8542662322056526369
+      Neon-lined cyberpunk platform segment_17: -3143915081472404372
+      Neon-lined cyberpunk platform segment_18: 1341091244098458765
+      Neon-lined cyberpunk platform segment_19: 5604039651696254890
+      Neon-lined cyberpunk platform segment_2: 7920196605747441817
+      Neon-lined cyberpunk platform segment_20: -3803375395269802067
+      Neon-lined cyberpunk platform segment_21: -1064427547242757799
+      Neon-lined cyberpunk platform segment_22: 675975298098827430
+      Neon-lined cyberpunk platform segment_23: -5598039417579371825
+      Neon-lined cyberpunk platform segment_24: -2624860015477122233
+      Neon-lined cyberpunk platform segment_25: -5146735356319856055
+      Neon-lined cyberpunk platform segment_26: -4254619929300202072
+      Neon-lined cyberpunk platform segment_27: -8860234942403863752
+      Neon-lined cyberpunk platform segment_28: 7087429009424419716
+      Neon-lined cyberpunk platform segment_29: 2360208995837072733
+      Neon-lined cyberpunk platform segment_3: 7902552389046434187
+      Neon-lined cyberpunk platform segment_30: 7082552191251070854
+      Neon-lined cyberpunk platform segment_31: 2707424289449519198
+      Neon-lined cyberpunk platform segment_32: -8593506592116801981
+      Neon-lined cyberpunk platform segment_4: -7101748146740837434
+      Neon-lined cyberpunk platform segment_5: -6435824843441541765
+      Neon-lined cyberpunk platform segment_6: -5387126770357696208
+      Neon-lined cyberpunk platform segment_7: 6378183069244812775
+      Neon-lined cyberpunk platform segment_8: 8741943416014057592
+      Neon-lined cyberpunk platform segment_9: -5552801742828930624
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

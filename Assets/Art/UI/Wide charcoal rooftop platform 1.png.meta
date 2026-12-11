@@ -1,0 +1,2015 @@
+fileFormatVersion: 2
+guid: 1f8b8ff01ac289b40ba5d980a072404a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6229630667224558685
+    second: Wide charcoal rooftop platform 1_0
+  - first:
+      213: 1693665499399894046
+    second: Wide charcoal rooftop platform 1_1
+  - first:
+      213: 5458196535411075985
+    second: Wide charcoal rooftop platform 1_2
+  - first:
+      213: 1269380554044079678
+    second: Wide charcoal rooftop platform 1_3
+  - first:
+      213: 8878416119127691234
+    second: Wide charcoal rooftop platform 1_4
+  - first:
+      213: -3320623733174444395
+    second: Wide charcoal rooftop platform 1_5
+  - first:
+      213: -8681048632957622610
+    second: Wide charcoal rooftop platform 1_6
+  - first:
+      213: 7324629095427160906
+    second: Wide charcoal rooftop platform 1_7
+  - first:
+      213: -2283935704120763405
+    second: Wide charcoal rooftop platform 1_8
+  - first:
+      213: 6032105050169680742
+    second: Wide charcoal rooftop platform 1_9
+  - first:
+      213: 2290823266731264395
+    second: Wide charcoal rooftop platform 1_10
+  - first:
+      213: 769856465335844477
+    second: Wide charcoal rooftop platform 1_11
+  - first:
+      213: -8718307692731958558
+    second: Wide charcoal rooftop platform 1_12
+  - first:
+      213: -2264574943319603225
+    second: Wide charcoal rooftop platform 1_13
+  - first:
+      213: 7120120938951458092
+    second: Wide charcoal rooftop platform 1_14
+  - first:
+      213: -7060445296080939836
+    second: Wide charcoal rooftop platform 1_15
+  - first:
+      213: -5385041275897228914
+    second: Wide charcoal rooftop platform 1_16
+  - first:
+      213: 6471908341460623457
+    second: Wide charcoal rooftop platform 1_17
+  - first:
+      213: -7391119794222377785
+    second: Wide charcoal rooftop platform 1_18
+  - first:
+      213: -7173058896648805006
+    second: Wide charcoal rooftop platform 1_19
+  - first:
+      213: 1790530777462285979
+    second: Wide charcoal rooftop platform 1_20
+  - first:
+      213: -6805151649059023307
+    second: Wide charcoal rooftop platform 1_21
+  - first:
+      213: -2978247724554783523
+    second: Wide charcoal rooftop platform 1_22
+  - first:
+      213: -7221722984216421827
+    second: Wide charcoal rooftop platform 1_23
+  - first:
+      213: 4239412845417562444
+    second: Wide charcoal rooftop platform 1_24
+  - first:
+      213: 1268003973002417358
+    second: Wide charcoal rooftop platform 1_25
+  - first:
+      213: 8258940121536129174
+    second: Wide charcoal rooftop platform 1_26
+  - first:
+      213: 779951061685319659
+    second: Wide charcoal rooftop platform 1_27
+  - first:
+      213: 694591014472113342
+    second: Wide charcoal rooftop platform 1_28
+  - first:
+      213: -20788075041740078
+    second: Wide charcoal rooftop platform 1_29
+  - first:
+      213: -4584022092780717742
+    second: Wide charcoal rooftop platform 1_30
+  - first:
+      213: 4653558410354902789
+    second: Wide charcoal rooftop platform 1_31
+  - first:
+      213: 4625529156090454312
+    second: Wide charcoal rooftop platform 1_32
+  - first:
+      213: 7613375689664582176
+    second: Wide charcoal rooftop platform 1_33
+  - first:
+      213: 8900792021800950660
+    second: Wide charcoal rooftop platform 1_34
+  - first:
+      213: 7539001420669280621
+    second: Wide charcoal rooftop platform 1_35
+  - first:
+      213: 4918505631084643002
+    second: Wide charcoal rooftop platform 1_36
+  - first:
+      213: -2411652829258792032
+    second: Wide charcoal rooftop platform 1_37
+  - first:
+      213: -328342110644718893
+    second: Wide charcoal rooftop platform 1_38
+  - first:
+      213: -8289434333960342958
+    second: Wide charcoal rooftop platform 1_39
+  - first:
+      213: -1181306224963741123
+    second: Wide charcoal rooftop platform 1_40
+  - first:
+      213: -6597468102260986817
+    second: Wide charcoal rooftop platform 1_41
+  - first:
+      213: -4572353773459128240
+    second: Wide charcoal rooftop platform 1_42
+  - first:
+      213: -3065496085960017810
+    second: Wide charcoal rooftop platform 1_43
+  - first:
+      213: 1986884283596561901
+    second: Wide charcoal rooftop platform 1_44
+  - first:
+      213: 2472244232939138271
+    second: Wide charcoal rooftop platform 1_45
+  - first:
+      213: -2178946950250429671
+    second: Wide charcoal rooftop platform 1_46
+  - first:
+      213: 1573598046175152420
+    second: Wide charcoal rooftop platform 1_47
+  - first:
+      213: 3346625223287214206
+    second: Wide charcoal rooftop platform 1_48
+  - first:
+      213: 5152168842991343171
+    second: Wide charcoal rooftop platform 1_49
+  - first:
+      213: -9097359642058428601
+    second: Wide charcoal rooftop platform 1_50
+  - first:
+      213: 6948634678952538856
+    second: Wide charcoal rooftop platform 1_51
+  - first:
+      213: -5007725223760753428
+    second: Wide charcoal rooftop platform 1_52
+  - first:
+      213: -6661511466971878205
+    second: Wide charcoal rooftop platform 1_53
+  - first:
+      213: -511979662086705781
+    second: Wide charcoal rooftop platform 1_54
+  - first:
+      213: -6822214910698364879
+    second: Wide charcoal rooftop platform 1_55
+  - first:
+      213: 4065030731502445366
+    second: Wide charcoal rooftop platform 1_56
+  - first:
+      213: -7036058634896532448
+    second: Wide charcoal rooftop platform 1_57
+  - first:
+      213: -5236746280898000519
+    second: Wide charcoal rooftop platform 1_58
+  - first:
+      213: 4870789563040744126
+    second: Wide charcoal rooftop platform 1_59
+  - first:
+      213: -3470231743464122790
+    second: Wide charcoal rooftop platform 1_60
+  - first:
+      213: -2277469584677563775
+    second: Wide charcoal rooftop platform 1_61
+  - first:
+      213: -339750238602020769
+    second: Wide charcoal rooftop platform 1_62
+  - first:
+      213: 4701844770266822700
+    second: Wide charcoal rooftop platform 1_63
+  - first:
+      213: -4974156165400328126
+    second: Wide charcoal rooftop platform 1_64
+  - first:
+      213: 5071063570579941021
+    second: Wide charcoal rooftop platform 1_65
+  - first:
+      213: -1333402551517397622
+    second: Wide charcoal rooftop platform 1_66
+  - first:
+      213: -4501059299149659745
+    second: Wide charcoal rooftop platform 1_67
+  - first:
+      213: 7036862267037302161
+    second: Wide charcoal rooftop platform 1_68
+  - first:
+      213: 320933456010733012
+    second: Wide charcoal rooftop platform 1_69
+  - first:
+      213: -4010471511071784920
+    second: Wide charcoal rooftop platform 1_70
+  - first:
+      213: -5946365960983819290
+    second: Wide charcoal rooftop platform 1_71
+  - first:
+      213: 6461383370350814780
+    second: Wide charcoal rooftop platform 1_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_0
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 562
+        width: 130
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a353360ae7eb89a0800000000000000
+      internalID: -6229630667224558685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_1
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 593
+        width: 120
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14b01c5ccb118710800000000000000
+      internalID: 1693665499399894046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_2
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 634
+        width: 44
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19be17784d86fbb40800000000000000
+      internalID: 5458196535411075985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_3
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 580
+        width: 59
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ef59073eebd9110800000000000000
+      internalID: 1269380554044079678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_4
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 590
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef45b4ab68763b70800000000000000
+      internalID: 8878416119127691234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_5
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 593
+        width: 40
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ed76fde46cae1d0800000000000000
+      internalID: -3320623733174444395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_6
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 561
+        width: 67
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6aba23348b68780800000000000000
+      internalID: -8681048632957622610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_7
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 609
+        width: 32
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b3d60da5f46a560800000000000000
+      internalID: 7324629095427160906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_8
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 600
+        width: 45
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbdc02f394dd40e0800000000000000
+      internalID: -2283935704120763405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_9
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 594
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663243b659756b350800000000000000
+      internalID: 6032105050169680742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 550
+        width: 82
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8987b0bf93aacf10800000000000000
+      internalID: 2290823266731264395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_11
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 594
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e716850641faa00800000000000000
+      internalID: 769856465335844477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_12
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 584
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eaf7245859520780800000000000000
+      internalID: -8718307692731958558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_13
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 523
+        width: 114
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e74f28561d9290e0800000000000000
+      internalID: -2264574943319603225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_14
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 566
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2db50c1540cfc260800000000000000
+      internalID: 7120120938951458092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_15
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 558
+        width: 132
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4940b3962440e90800000000000000
+      internalID: -7060445296080939836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_16
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 618
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e815451ad7d7445b0800000000000000
+      internalID: -5385041275897228914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_17
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 617
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160e5afc856d0d950800000000000000
+      internalID: 6471908341460623457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_18
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 608
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4540df4b77d6990800000000000000
+      internalID: -7391119794222377785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_19
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 562
+        width: 69
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275ea4020fc247c90800000000000000
+      internalID: -7173058896648805006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_20
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 538
+        width: 55
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b962b06614e39d810800000000000000
+      internalID: 1790530777462285979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_21
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 602
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5365c2361ae3f81a0800000000000000
+      internalID: -6805151649059023307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_22
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 562
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4fbc459732ba6d0800000000000000
+      internalID: -2978247724554783523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_23
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 538
+        width: 49
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a918b453947cb90800000000000000
+      internalID: -7221722984216421827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_24
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 590
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c418753858b65da30800000000000000
+      internalID: 4239412845417562444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_25
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 562
+        width: 79
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4d79035ead89110800000000000000
+      internalID: 1268003973002417358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_26
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 600
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698e1656846ad9270800000000000000
+      internalID: 8258940121536129174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_27
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 564
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be731f5bb51f2da00800000000000000
+      internalID: 779951061685319659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_28
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 562
+        width: 50
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcd9c9f8dea3a900800000000000000
+      internalID: 694591014472113342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_29
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 554
+        width: 55
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2daa29b1b5526bff0800000000000000
+      internalID: -20788075041740078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_30
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 566
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259334d91384260c0800000000000000
+      internalID: -4584022092780717742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_31
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 570
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5074cb6f7b2c49040800000000000000
+      internalID: 4653558410354902789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_32
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 560
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821ebf6a24e213040800000000000000
+      internalID: 4625529156090454312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_33
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 559
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0225d043ad428a960800000000000000
+      internalID: 7613375689664582176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_34
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 560
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b93177f27f58b70800000000000000
+      internalID: 8900792021800950660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_35
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 574
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61682849d9ef9860800000000000000
+      internalID: 7539001420669280621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_36
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 570
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab20f86efca024440800000000000000
+      internalID: 4918505631084643002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_37
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 584
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3c67e7786188ed0800000000000000
+      internalID: -2411652829258792032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_38
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 562
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2383a079e717bf0800000000000000
+      internalID: -328342110644718893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_39
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 576
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252fd5f746306fc80800000000000000
+      internalID: -8289434333960342958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_40
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 562
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a141a4f382b9fe0800000000000000
+      internalID: -1181306224963741123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_41
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 576
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c63c347b51174a0800000000000000
+      internalID: -6597468102260986817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_42
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 562
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0504d89e77cbb80c0800000000000000
+      internalID: -4572353773459128240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_43
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 576
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68b0003d8b2575d0800000000000000
+      internalID: -3065496085960017810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_44
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 561
+        width: 94
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded549d9ab4d29b10800000000000000
+      internalID: 1986884283596561901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_45
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 560
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc6856080d2f4220800000000000000
+      internalID: 2472244232939138271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_46
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 580
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91307e51b43d2c1e0800000000000000
+      internalID: -2178946950250429671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_47
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 574
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429c481f51b86d510800000000000000
+      internalID: 1573598046175152420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_48
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 528
+        width: 39
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70956ec8e9917e20800000000000000
+      internalID: 3346625223287214206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_49
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 564
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346955de34e208740800000000000000
+      internalID: 5152168842991343171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_50
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 562
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fe12dfa9fafb180800000000000000
+      internalID: -9097359642058428601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_51
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 534
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e23de0dc628e6060800000000000000
+      internalID: 6948634678952538856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_52
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 570
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec0af8e07cf08ab0800000000000000
+      internalID: -5007725223760753428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_53
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 562
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc23ff6d9e8d83a0800000000000000
+      internalID: -6661511466971878205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_54
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 562
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8de81db53515e8f0800000000000000
+      internalID: -511979662086705781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_55
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 570
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13063723faf9251a0800000000000000
+      internalID: -6822214910698364879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_56
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 562
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633ef30b9e3e96830800000000000000
+      internalID: 4065030731502445366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_57
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 562
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c1c2043f5ea5e90800000000000000
+      internalID: -7036058634896532448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_58
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 554
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9790a34c0075357b0800000000000000
+      internalID: -5236746280898000519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_59
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 566
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb249b01d45889340800000000000000
+      internalID: 4870789563040744126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_60
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 568
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56598a8d9247dfc0800000000000000
+      internalID: -3470231743464122790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_61
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 562
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1829982ba7dc460e0800000000000000
+      internalID: -2277469584677563775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_62
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 576
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58b5c345f6f84bf0800000000000000
+      internalID: -339750238602020769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_63
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 564
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2838c838ee404140800000000000000
+      internalID: 4701844770266822700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_64
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 564
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2488eff525f38fab0800000000000000
+      internalID: -4974156165400328126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_65
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 564
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9667d52379006640800000000000000
+      internalID: 5071063570579941021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_66
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 565
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8db43ea17dce7de0800000000000000
+      internalID: -1333402551517397622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_67
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 566
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9147314a660981c0800000000000000
+      internalID: -4501059299149659745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_68
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 561
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dbb10f2f4f7a160800000000000000
+      internalID: 7036862267037302161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_69
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 562
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5ee02274f247400800000000000000
+      internalID: 320933456010733012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 49
+        width: 2172
+        height: 436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8200eb8b861f758c0800000000000000
+      internalID: -4010471511071784920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_71
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 95
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebc517e9a34a7da0800000000000000
+      internalID: -5946365960983819290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wide charcoal rooftop platform 1_72
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 114
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36606301f17ba950800000000000000
+      internalID: 6461383370350814780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wide charcoal rooftop platform 1_0: -6229630667224558685
+      Wide charcoal rooftop platform 1_1: 1693665499399894046
+      Wide charcoal rooftop platform 1_10: 2290823266731264395
+      Wide charcoal rooftop platform 1_11: 769856465335844477
+      Wide charcoal rooftop platform 1_12: -8718307692731958558
+      Wide charcoal rooftop platform 1_13: -2264574943319603225
+      Wide charcoal rooftop platform 1_14: 7120120938951458092
+      Wide charcoal rooftop platform 1_15: -7060445296080939836
+      Wide charcoal rooftop platform 1_16: -5385041275897228914
+      Wide charcoal rooftop platform 1_17: 6471908341460623457
+      Wide charcoal rooftop platform 1_18: -7391119794222377785
+      Wide charcoal rooftop platform 1_19: -7173058896648805006
+      Wide charcoal rooftop platform 1_2: 5458196535411075985
+      Wide charcoal rooftop platform 1_20: 1790530777462285979
+      Wide charcoal rooftop platform 1_21: -6805151649059023307
+      Wide charcoal rooftop platform 1_22: -2978247724554783523
+      Wide charcoal rooftop platform 1_23: -7221722984216421827
+      Wide charcoal rooftop platform 1_24: 4239412845417562444
+      Wide charcoal rooftop platform 1_25: 1268003973002417358
+      Wide charcoal rooftop platform 1_26: 8258940121536129174
+      Wide charcoal rooftop platform 1_27: 779951061685319659
+      Wide charcoal rooftop platform 1_28: 694591014472113342
+      Wide charcoal rooftop platform 1_29: -20788075041740078
+      Wide charcoal rooftop platform 1_3: 1269380554044079678
+      Wide charcoal rooftop platform 1_30: -4584022092780717742
+      Wide charcoal rooftop platform 1_31: 4653558410354902789
+      Wide charcoal rooftop platform 1_32: 4625529156090454312
+      Wide charcoal rooftop platform 1_33: 7613375689664582176
+      Wide charcoal rooftop platform 1_34: 8900792021800950660
+      Wide charcoal rooftop platform 1_35: 7539001420669280621
+      Wide charcoal rooftop platform 1_36: 4918505631084643002
+      Wide charcoal rooftop platform 1_37: -2411652829258792032
+      Wide charcoal rooftop platform 1_38: -328342110644718893
+      Wide charcoal rooftop platform 1_39: -8289434333960342958
+      Wide charcoal rooftop platform 1_4: 8878416119127691234
+      Wide charcoal rooftop platform 1_40: -1181306224963741123
+      Wide charcoal rooftop platform 1_41: -6597468102260986817
+      Wide charcoal rooftop platform 1_42: -4572353773459128240
+      Wide charcoal rooftop platform 1_43: -3065496085960017810
+      Wide charcoal rooftop platform 1_44: 1986884283596561901
+      Wide charcoal rooftop platform 1_45: 2472244232939138271
+      Wide charcoal rooftop platform 1_46: -2178946950250429671
+      Wide charcoal rooftop platform 1_47: 1573598046175152420
+      Wide charcoal rooftop platform 1_48: 3346625223287214206
+      Wide charcoal rooftop platform 1_49: 5152168842991343171
+      Wide charcoal rooftop platform 1_5: -3320623733174444395
+      Wide charcoal rooftop platform 1_50: -9097359642058428601
+      Wide charcoal rooftop platform 1_51: 6948634678952538856
+      Wide charcoal rooftop platform 1_52: -5007725223760753428
+      Wide charcoal rooftop platform 1_53: -6661511466971878205
+      Wide charcoal rooftop platform 1_54: -511979662086705781
+      Wide charcoal rooftop platform 1_55: -6822214910698364879
+      Wide charcoal rooftop platform 1_56: 4065030731502445366
+      Wide charcoal rooftop platform 1_57: -7036058634896532448
+      Wide charcoal rooftop platform 1_58: -5236746280898000519
+      Wide charcoal rooftop platform 1_59: 4870789563040744126
+      Wide charcoal rooftop platform 1_6: -8681048632957622610
+      Wide charcoal rooftop platform 1_60: -3470231743464122790
+      Wide charcoal rooftop platform 1_61: -2277469584677563775
+      Wide charcoal rooftop platform 1_62: -339750238602020769
+      Wide charcoal rooftop platform 1_63: 4701844770266822700
+      Wide charcoal rooftop platform 1_64: -4974156165400328126
+      Wide charcoal rooftop platform 1_65: 5071063570579941021
+      Wide charcoal rooftop platform 1_66: -1333402551517397622
+      Wide charcoal rooftop platform 1_67: -4501059299149659745
+      Wide charcoal rooftop platform 1_68: 7036862267037302161
+      Wide charcoal rooftop platform 1_69: 320933456010733012
+      Wide charcoal rooftop platform 1_7: 7324629095427160906
+      Wide charcoal rooftop platform 1_70: -4010471511071784920
+      Wide charcoal rooftop platform 1_71: -5946365960983819290
+      Wide charcoal rooftop platform 1_72: 6461383370350814780
+      Wide charcoal rooftop platform 1_8: -2283935704120763405
+      Wide charcoal rooftop platform 1_9: 6032105050169680742
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

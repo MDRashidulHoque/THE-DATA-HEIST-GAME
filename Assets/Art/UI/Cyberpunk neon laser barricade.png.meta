@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: dae68483413d76041b10ad917ea35902
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -53628007173271358
+    second: Cyberpunk neon laser barricade_0
+  - first:
+      213: -8829369923822863787
+    second: Cyberpunk neon laser barricade_1
+  - first:
+      213: -767564735249908482
+    second: Cyberpunk neon laser barricade_2
+  - first:
+      213: 5894893494632899824
+    second: Cyberpunk neon laser barricade_3
+  - first:
+      213: -7343715343836087082
+    second: Cyberpunk neon laser barricade_4
+  - first:
+      213: -911080109876931516
+    second: Cyberpunk neon laser barricade_5
+  - first:
+      213: -2630934778597191917
+    second: Cyberpunk neon laser barricade_6
+  - first:
+      213: 2402877791316571881
+    second: Cyberpunk neon laser barricade_7
+  - first:
+      213: 5305589411896803989
+    second: Cyberpunk neon laser barricade_8
+  - first:
+      213: 4345344222320414839
+    second: Cyberpunk neon laser barricade_9
+  - first:
+      213: 7050439230779563160
+    second: Cyberpunk neon laser barricade_10
+  - first:
+      213: -1289834716393918935
+    second: Cyberpunk neon laser barricade_11
+  - first:
+      213: 5441284533209913591
+    second: Cyberpunk neon laser barricade_12
+  - first:
+      213: 5895055448419083589
+    second: Cyberpunk neon laser barricade_13
+  - first:
+      213: -8397501309989594392
+    second: Cyberpunk neon laser barricade_14
+  - first:
+      213: 23686290633221525
+    second: Cyberpunk neon laser barricade_15
+  - first:
+      213: -5990067621573960430
+    second: Cyberpunk neon laser barricade_16
+  - first:
+      213: 2166692812559863166
+    second: Cyberpunk neon laser barricade_17
+  - first:
+      213: 2031467338219277518
+    second: Cyberpunk neon laser barricade_18
+  - first:
+      213: 8743800689473296697
+    second: Cyberpunk neon laser barricade_19
+  - first:
+      213: 1535700312643227889
+    second: Cyberpunk neon laser barricade_20
+  - first:
+      213: -2363646939758607258
+    second: Cyberpunk neon laser barricade_21
+  - first:
+      213: -4673527862634509561
+    second: Cyberpunk neon laser barricade_22
+  - first:
+      213: 102388947067848408
+    second: Cyberpunk neon laser barricade_23
+  - first:
+      213: 7873230911348008826
+    second: Cyberpunk neon laser barricade_24
+  - first:
+      213: 6725285849223288126
+    second: Cyberpunk neon laser barricade_25
+  - first:
+      213: -8938617301092287288
+    second: Cyberpunk neon laser barricade_26
+  - first:
+      213: -6515366836690583809
+    second: Cyberpunk neon laser barricade_27
+  - first:
+      213: 3154575768643718284
+    second: Cyberpunk neon laser barricade_28
+  - first:
+      213: -4999997803896370395
+    second: Cyberpunk neon laser barricade_29
+  - first:
+      213: 5970812288075952976
+    second: Cyberpunk neon laser barricade_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 1332
+        height: 1141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0dc629c99714ff0800000000000000
+      internalID: -53628007173271358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_1
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1120
+        width: 57
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a350495d6c77580800000000000000
+      internalID: -8829369923822863787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_2
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1136
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcff45a0ff0955f0800000000000000
+      internalID: -767564735249908482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_3
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1087
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4ea50a66edec150800000000000000
+      internalID: 5894893494632899824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_4
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1095
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc701fadc1e51a90800000000000000
+      internalID: -7343715343836087082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_5
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1093
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4449cd897713b53f0800000000000000
+      internalID: -911080109876931516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_6
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1097
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f4e7612ca0d7bd0800000000000000
+      internalID: -2630934778597191917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 1093
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e67916ce9cb85120800000000000000
+      internalID: 2402877791316571881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_8
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 1095
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592ce2cb57d31a940800000000000000
+      internalID: 5305589411896803989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_9
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1095
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770543e2c83cd4c30800000000000000
+      internalID: 4345344222320414839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1079
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c1815202138d160800000000000000
+      internalID: 7050439230779563160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 763
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92eaf56c826991ee0800000000000000
+      internalID: -1289834716393918935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 749
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8ddcb2473538b40800000000000000
+      internalID: 5441284533209913591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 392
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545204e62b17fc150800000000000000
+      internalID: 5895055448419083589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_14
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 98
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea5139ec05167b80800000000000000
+      internalID: -8397501309989594392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 82
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5956d3b4e86245000800000000000000
+      internalID: 23686290633221525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_16
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 82
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21dd3832c310fdca0800000000000000
+      internalID: -5990067621573960430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_17
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 53
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7dc50622a3a11e10800000000000000
+      internalID: 2166692812559863166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_18
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 82
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc4e5be7c8313c10800000000000000
+      internalID: 2031467338219277518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_19
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9391fd28668385970800000000000000
+      internalID: 8743800689473296697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_20
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 63
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f05e804c47ef4510800000000000000
+      internalID: 1535700312643227889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_21
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 52
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664cf35a1a3a23fd0800000000000000
+      internalID: -2363646939758607258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_22
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 49
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b87cb9b2b442fb0800000000000000
+      internalID: -4673527862634509561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_23
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 45
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6c7e27432cb6100800000000000000
+      internalID: 102388947067848408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_24
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 29
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77e589bcc5534d60800000000000000
+      internalID: 7873230911348008826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 13
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e355ae709d3055d50800000000000000
+      internalID: 6725285849223288126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_26
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 15
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccbb396ce6a3f380800000000000000
+      internalID: -8938617301092287288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_27
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 17
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe72b5c164c495a0800000000000000
+      internalID: -6515366836690583809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_28
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 39
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c401ba2fd47cb20800000000000000
+      internalID: 3154575768643718284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_29
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 27
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b060d0d707c9ab0800000000000000
+      internalID: -4999997803896370395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyberpunk neon laser barricade_30
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053fd4b24269cd250800000000000000
+      internalID: 5970812288075952976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cyberpunk neon laser barricade_0: -53628007173271358
+      Cyberpunk neon laser barricade_1: -8829369923822863787
+      Cyberpunk neon laser barricade_10: 7050439230779563160
+      Cyberpunk neon laser barricade_11: -1289834716393918935
+      Cyberpunk neon laser barricade_12: 5441284533209913591
+      Cyberpunk neon laser barricade_13: 5895055448419083589
+      Cyberpunk neon laser barricade_14: -8397501309989594392
+      Cyberpunk neon laser barricade_15: 23686290633221525
+      Cyberpunk neon laser barricade_16: -5990067621573960430
+      Cyberpunk neon laser barricade_17: 2166692812559863166
+      Cyberpunk neon laser barricade_18: 2031467338219277518
+      Cyberpunk neon laser barricade_19: 8743800689473296697
+      Cyberpunk neon laser barricade_2: -767564735249908482
+      Cyberpunk neon laser barricade_20: 1535700312643227889
+      Cyberpunk neon laser barricade_21: -2363646939758607258
+      Cyberpunk neon laser barricade_22: -4673527862634509561
+      Cyberpunk neon laser barricade_23: 102388947067848408
+      Cyberpunk neon laser barricade_24: 7873230911348008826
+      Cyberpunk neon laser barricade_25: 6725285849223288126
+      Cyberpunk neon laser barricade_26: -8938617301092287288
+      Cyberpunk neon laser barricade_27: -6515366836690583809
+      Cyberpunk neon laser barricade_28: 3154575768643718284
+      Cyberpunk neon laser barricade_29: -4999997803896370395
+      Cyberpunk neon laser barricade_3: 5894893494632899824
+      Cyberpunk neon laser barricade_30: 5970812288075952976
+      Cyberpunk neon laser barricade_4: -7343715343836087082
+      Cyberpunk neon laser barricade_5: -911080109876931516
+      Cyberpunk neon laser barricade_6: -2630934778597191917
+      Cyberpunk neon laser barricade_7: 2402877791316571881
+      Cyberpunk neon laser barricade_8: 5305589411896803989
+      Cyberpunk neon laser barricade_9: 4345344222320414839
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
