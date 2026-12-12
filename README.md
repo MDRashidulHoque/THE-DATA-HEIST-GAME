@@ -2,9 +2,9 @@
 
 The Data Heist Game is a single-player 2D action runner built in Unity. Race across neon rooftops and a lakeside highway, jump over gaps, duck under hazards, and fire at enemies. Collect health and cash along the way, then spend your earnings on characters in the shop.
 
-![The Data Heist title screen artwork showing the neon skyline and main menu](Assets/Art/UI/Neon%20Rooftop%20Data%20Heist.png)
+![The Data Heist Game main menu with Play, Shop, Options, and Quit](docs/main-menu.png)
 
-*Title screen artwork from the project.*
+*In-game main menu.*
 
 ## Features
 
